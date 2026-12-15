@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme-mode="dark" data-section-theme="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadiye Nur Sağlam | Kişisel Web Sitesi</title>
+  <meta name="description" content="Sadiye Nur Sağlam — Zonguldak Bülent Ecevit Üniversitesi 1. sınıf öğrencisi. Algoritma, Python, Web Tasarım yolculuğu, mini oyunlar ve sohbet alanı." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Dinamik Arka Plan Efektleri -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Üst Menü (Header) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-avatar">SN</span>
+        <div class="brand-text">
+          <span class="brand-name">Sadiye Nur Sağlam</span>
+          <span class="brand-sub" data-i18n="brandSub">Yazılım & Web Yolculuğu</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Ana Menü">
+        <button class="nav-link active" data-section="home" data-i18n="navHome">Ana Sayfa</button>
+        <button class="nav-link" data-section="about" data-i18n="navAbout">Hakkımda</button>
+        <button class="nav-link" data-section="games" data-i18n="navGames">Oyunlar</button>
+        <button class="nav-link" data-section="chat" data-i18n="navChat">Sohbet Odası</button>
+        <button class="nav-link" data-section="contact" data-i18n="navContact">İletişim</button>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Otomatik/Manuel Renk Paleti Seçici -->
+        <div class="palette-picker" title="Renk Teması">
+          <button class="palette-btn" id="paletteToggleBtn" aria-label="Renk Temasını Değiştir">
+            <span class="palette-dot"></span>
+            <span class="palette-label" data-i18n="themeAuto">Oto Renk</span>
+          </button>
+          <div class="palette-dropdown" id="paletteDropdown">
+            <button class="palette-option active" data-palette="auto">
+              <span class="swatch swatch-auto"></span>
+              <span data-i18n="paletteAuto">Menüye Göre Değişsin</span>
+            </button>
+            <button class="palette-option" data-palette="home">
+              <span class="swatch swatch-home"></span>
+              <span data-i18n="paletteAmber">Antep Bakırı & Gece</span>
+            </button>
+            <button class="palette-option" data-palette="about">
+              <span class="swatch swatch-about"></span>
+              <span data-i18n="paletteEmerald">Zümrüt Gelişim</span>
+            </button>
+            <button class="palette-option" data-palette="games">
+              <span class="swatch swatch-games"></span>
+              <span data-i18n="paletteNeon">Mor & Mercan Oyun</span>
+            </button>
+            <button class="palette-option" data-palette="chat">
+              <span class="swatch swatch-chat"></span>
+              <span data-i18n="paletteOcean">Karadeniz Mavisi</span>
+            </button>
+            <button class="palette-option" data-palette="contact">
+              <span class="swatch swatch-contact"></span>
+              <span data-i18n="paletteGold">Altın & Lavanta</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Aydınlık / Koyu Mod -->
+        <button class="icon-btn" id="modeToggleBtn" aria-label="Aydınlık/Koyu Tema">
+          <span id="modeIcon">☀️</span>
+        </button>
+
+        <!-- TR / EN Dil Seçici -->
+        <div class="lang-switch" role="group" aria-label="Dil Seçimi">
+          <button class="lang-btn active" data-lang="tr">TR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ana İçerik Alanı (Menüler Arası Geçişli Sayfalar) -->
+  <main class="container main-content">
+
+    <!-- 1. ANA SAYFA (HOME) -->
+    <section id="section-home" class="page-section active" aria-labelledby="homeTitle">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="badge-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">Gaziantep'ten Zonguldak'a • Üreten Öğrenci</span>
+          </div>
+
+          <h1 id="homeTitle" class="hero-title">
+            <span data-i18n="heroGreeting">Merhaba, ben</span>
+            <span class="gradient-text">Sadiye Nur Sağlam</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            Zonguldak Devrek Bülent Ecevit Üniversitesi 1. sınıf öğrencisiyim. Sıfırdan başlayarak kendimi yazılım dünyasında iyi yerlere taşımayı hedefliyorum. Algoritma, Python ve web tasarım eğitimlerimi pratik projeler ve oyunlarla pekiştiriyorum.
+          </p>
+
+          <blockquote class="motto-card">
+            <span class="quote-mark">“</span>
+            <p id="mottoText" data-i18n="mottoText">
+              Merakla başlayan her yolculuk, yeni bir şey üretme cesaretiyle anlam kazanır.
+            </p>
+          </blockquote>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-jump="games">
+              <span>🎮</span> <span data-i18n="btnPlayGames">Oyunları Keşfet</span>
+            </button>
+            <button class="btn btn-secondary" data-jump="chat">
+              <span>💬</span> <span data-i18n="btnJoinChat">Sohbet Odasına Katıl</span>
+            </button>
+            <button class="btn btn-ghost" data-jump="about">
+              <span data-i18n="btnMyJourney">Yolculuğum →</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card-stack">
+          <div class="profile-card glass-card">
+            <div class="profile-top">
+              <div class="profile-avatar-lg">
+                <span>SN</span>
+                <span class="status-ring" title="Öğrenmeye Açık"></span>
+              </div>
+              <div>
+                <h2 class="profile-name">Sadiye Nur Sağlam</h2>
+                <p class="profile-role" data-i18n="profileRole">Üniversite 1. Sınıf Öğrencisi</p>
+              </div>
+            </div>
+
+            <div class="profile-facts">
+              <div class="fact-item">
+                <span class="fact-icon">📍</span>
+                <div>
+                  <small data-i18n="factFromLabel">Memleket</small>
+                  <strong data-i18n="factFromValue">Gaziantep (Antepli)</strong>
+                </div>
+              </div>
+              <div class="fact-item">
+                <span class="fact-icon">🏫</span>
+                <div>
+                  <small data-i18n="factHighSchoolLabel">Mezuniyet</small>
+                  <strong>Yeşievler Borsa İstanbul Anadolu Lisesi</strong>
+                </div>
+              </div>
+              <div class="fact-item">
+                <span class="fact-icon">🎓</span>
+                <div>
+                  <small data-i18n="factUniLabel">Üniversite</small>
+                  <strong data-i18n="factUniValue">Zonguldak Devrek Bülent Ecevit Üni. (1. Sınıf)</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-skills">
+              <span class="skill-chip">Algoritma</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">HTML (Başlangıç)</span>
+              <span class="skill-chip">CSS (Başlangıç)</span>
+              <span class="skill-chip" data-i18n="skillWebDesign">Web Tasarım</span>
+            </div>
+
+            <div class="profile-links">
+              <a href="mailto:sadiyenursaglam@gmail.com" class="mini-link">✉️ sadiyenursaglam@gmail.com</a>
+              <a href="https://linkedin.com/in/sadiye-nur-sa%C4%9Flam" target="_blank" rel="noopener noreferrer" class="mini-link">🔗 LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Hızlı Gezinme Kartları -->
+          <div class="quick-highlights">
+            <button class="highlight-tile glass-card" data-jump="games">
+              <span class="tile-emoji">🃏</span>
+              <strong data-i18n="tileTabooTitle">Tabu & Bilgi Oyunları</strong>
+              <small data-i18n="tileTabooSub">Ders + Genel Kültür</small>
+            </button>
+            <button class="highlight-tile glass-card" data-jump="chat">
+              <span class="tile-emoji">🗨️</span>
+              <strong data-i18n="tileChatTitle">Topluluk Sohbeti</strong>
+              <small data-i18n="tileChatSub">Bana & birbirinize yazın</small>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HAKKIMDA & EĞİTİM YOLCULUĞU (ABOUT) -->
+    <section id="section-about" class="page-section" aria-labelledby="aboutTitle">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="aboutTag">HİKAYEM & HEDEFLERİM</span>
+        <h2 id="aboutTitle" class="section-title" data-i18n="aboutTitle">Sıfırdan Başlayan Üretim Yolculuğu</h2>
+        <p class="section-subtitle" data-i18n="aboutSubtitle">
+          Her satır kodda yeni bir fikir, her pratikte biraz daha fazla tecrübe.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-story">
+          <h3 data-i18n="storyHeading">Ben Kimim?</h3>
+          <p data-i18n="storyP1">
+            Ben Sadiye Nur Sağlam, Antepliyim. Lise eğitimimi Yeşievler Borsa İstanbul Anadolu Lisesi'nde tamamladım. Şu anda Zonguldak Devrek Bülent Ecevit Üniversitesi 1. sınıf öğrencisiyim.
+          </p>
+          <p data-i18n="storyP2">
+            Yazılım alanına sıfırdan adım attım ve adım adım kendimi çok iyi yerlere taşımayı hedefliyorum. Şu anda algoritma mantığı, Python programlama, web tasarım ve yazılım geliştirme üzerine eğitimler alıyor; öğrendiğim her konuyu küçük pratik örnekler ve bu web sitesindeki gibi etkileşimli oyunlarla pekiştiriyorum.
+          </p>
+          <div class="motto-inline">
+            <strong>Motto:</strong> <span data-i18n="mottoText">Merakla başlayan her yolculuk, yeni bir şey üretme cesaretiyle anlam kazanır.</span>
+          </div>
+        </div>
+
+        <div class="glass-card timeline-card">
+          <h3 data-i18n="timelineHeading">Eğitim Yolculuğum</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-content">
+                <span class="timeline-badge" data-i18n="tl1Badge">Köken</span>
+                <h4 data-i18n="tl1Title">Gaziantep</h4>
+                <p data-i18n="tl1Desc">Kültürü, enerjisi ve azmiyle beni şekillendiren memleketim.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-content">
+                <span class="timeline-badge" data-i18n="tl2Badge">Lise Mezuniyeti</span>
+                <h4>Yeşievler Borsa İstanbul Anadolu Lisesi</h4>
+                <p data-i18n="tl2Desc">Temel akademik birikimimi ve hedeflerime giden disiplini kazandığım dönem.</p>
+              </div>
+            </div>
+            <div class="timeline-item active-step">
+              <span class="timeline-dot"></span>
+              <div class="timeline-content">
+                <span class="timeline-badge" data-i18n="tl3Badge">Şu An • 1. Sınıf</span>
+                <h4 data-i18n="tl3Title">Zonguldak Devrek Bülent Ecevit Üniversitesi</h4>
+                <p data-i18n="tl3Desc">Algoritma, Python, HTML/CSS ve yazılım geliştirme eğitimleriyle kendimi geliştiriyorum.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Öğrenme & Yetkinlik Kartları -->
+      <div class="skills-showcase">
+        <h3 class="sub-heading" data-i18n="skillsHeading">Şu An Neler Öğreniyorum & Geliştiriyorum?</h3>
+        <div class="skills-grid" id="skillsGrid">
+          <!-- JS tarafından doldurulacak -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OYUN ALANI (GAMES) -->
+    <section id="section-games" class="page-section" aria-labelledby="gamesTitle">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="gamesTag">EĞLENEREK ÖĞREN</span>
+        <h2 id="gamesTitle" class="section-title" data-i18n="gamesTitle">Ders & Genel Kültür Oyun Alanı</h2>
+        <p class="section-subtitle" data-i18n="gamesSubtitle">
+          Algoritma, Python, HTML/CSS bilgini Tabu ve Quiz ile test et, genel kültürde yarış!
+        </p>
+      </div>
+
+      <!-- Oyun Sekmeleri -->
+      <div class="game-tabs" role="tablist">
+        <button class="game-tab active" data-game="taboo">
+          <span>🃏</span> <span data-i18n="tabTaboo">Yazılım & Ders Tabu</span>
+        </button>
+        <button class="game-tab" data-game="lessonQuiz">
+          <span>💻</span> <span data-i18n="tabLessonQuiz">Ders Bilgi Yarışması</span>
+        </button>
+        <button class="game-tab" data-game="cultureQuiz">
+          <span>🌍</span> <span data-i18n="tabCultureQuiz">Genel Kültür Yarışması</span>
+        </button>
+      </div>
+
+      <!-- Oyun 1: Tabu -->
+      <div id="game-taboo" class="game-panel active glass-card">
+        <div class="taboo-topbar">
+          <div class="taboo-stats">
+            <div class="stat-box">
+              <small data-i18n="scoreLabel">Skor</small>
+              <strong id="tabooScore">0</strong>
+            </div>
+            <div class="stat-box">
+              <small data-i18n="timerLabel">Süre</small>
+              <strong id="tabooTimer">60s</strong>
+            </div>
+            <div class="stat-box">
+              <small data-i18n="passLeftLabel">Pas Hakkı</small>
+              <strong id="tabooPasses">3</strong>
+            </div>
+          </div>
+
+          <div class="taboo-category-wrap">
+            <label for="tabooCategorySelect" data-i18n="categoryLabel">Kategori:</label>
+            <select id="tabooCategorySelect" class="custom-select">
+              <option value="all" data-i18n="catAll">Tümü (Ders + Genel Kültür)</option>
+              <option value="tech" data-i18n="catTech">Algoritma, Python & Web</option>
+              <option value="culture" data-i18n="catCulture">Genel Kültür</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="tabooStage" class="taboo-stage">
+          <div class="taboo-intro" id="tabooIntro">
+            <div class="intro-icon">🃏</div>
+            <h3 data-i18n="tabooIntroTitle">Tabu Nasıl Oynanır?</h3>
+            <p data-i18n="tabooIntroDesc">
+              Karttaki ana kelimeyi yasaklı kelimeleri kullanmadan arkadaşına anlat veya kendini test et! 60 saniyede en yüksek skoru yap.
+            </p>
+            <button class="btn btn-primary" id="startTabooBtn" data-i18n="startGameBtn">Oyunu Başlat</button>
+          </div>
+
+          <div class="taboo-card-area hidden" id="tabooCardArea">
+            <div class="taboo-card">
+              <div class="taboo-card-header">
+                <span class="taboo-cat-badge" id="tabooCardCat">Python</span>
+                <span class="taboo-card-num" id="tabooCardCounter">1 / 12</span>
+              </div>
+              <h3 class="taboo-word" id="tabooMainWord">ALGORİTMA</h3>
+              <div class="taboo-divider" data-i18n="forbiddenTitle">YASAKLI KELİMELER</div>
+              <ul class="forbidden-list" id="tabooForbiddenList"></ul>
+            </div>
+
+            <div class="taboo-controls">
+              <button class="btn btn-danger" id="tabooFailBtn">
+                <span>🚫</span> <span data-i18n="btnTaboo">Tabu (-1)</span>
+              </button>
+              <button class="btn btn-secondary" id="tabooPassBtn">
+                <span>⏭️</span> <span data-i18n="btnPass">Pas</span>
+              </button>
+              <button class="btn btn-success" id="tabooCorrectBtn">
+                <span>✅</span> <span data-i18n="btnCorrect">Doğru (+1)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="taboo-result hidden" id="tabooResult">
+            <div class="result-emoji">🏆</div>
+            <h3 data-i18n="timeUpTitle">Süre Doldu!</h3>
+            <p id="tabooResultSummary"></p>
+            <button class="btn btn-primary" id="restartTabooBtn" data-i18n="playAgainBtn">Tekrar Oyna</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Oyun 2: Ders Bilgi Yarışması -->
+      <div id="game-lessonQuiz" class="game-panel glass-card">
+        <div class="quiz-container" id="lessonQuizContainer"></div>
+      </div>
+
+      <!-- Oyun 3: Genel Kültür Yarışması -->
+      <div id="game-cultureQuiz" class="game-panel glass-card">
+        <div class="quiz-container" id="cultureQuizContainer"></div>
+      </div>
+    </section>
+
+    <!-- 4. SOHBET ODASI (CHAT ROOM) -->
+    <section id="section-chat" class="page-section" aria-labelledby="chatTitle">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="chatTag">TOPLULUK & MESAJLAŞMA</span>
+        <h2 id="chatTitle" class="section-title" data-i18n="chatTitle">Sohbet Odası & Mesaj Panosu</h2>
+        <p class="section-subtitle" data-i18n="chatSubtitle">
+          Ziyaretçiler kendi aralarında sohbet edebilir, yazılım sorabilir veya bana doğrudan not bırakabilir.
+        </p>
+      </div>
+
+      <div class="chat-layout">
+        <!-- Sol Kenar Çubuğu: Odalar & Kullanıcı Adı -->
+        <aside class="chat-sidebar glass-card">
+          <div class="nickname-box">
+            <label for="chatNickname" data-i18n="nicknameLabel">Takma Adın (Nick)</label>
+            <div class="nickname-input-row">
+              <input type="text" id="chatNickname" maxlength="24" placeholder="Örn: KodGezgini" />
+            </div>
+            <small class="chat-hint" data-i18n="chatLocalNote">
+              💡 Mesajlar tarayıcında kaydedilir ve açık sekmeler arasında anlık senkronize olur.
+            </small>
+          </div>
+
+          <div class="channel-list">
+            <h4 data-i18n="channelsHeading">Sohbet Kanalları</h4>
+            <button class="channel-btn active" data-channel="general">
+              <span>#</span>
+              <span data-i18n="chGeneral">genel-sohbet</span>
+            </button>
+            <button class="channel-btn" data-channel="coding">
+              <span>#</span>
+              <span data-i18n="chCoding">algoritma-python-web</span>
+            </button>
+            <button class="channel-btn" data-channel="games">
+              <span>#</span>
+              <span data-i18n="chGames">oyun-ve-kultur</span>
+            </button>
+            <button class="channel-btn" data-channel="toSadiye">
+              <span>💌</span>
+              <span data-i18n="chSadiye">sadiyeye-mesaj</span>
+            </button>
+          </div>
+
+          <div class="direct-mail-cta">
+            <p data-i18n="directMailNote">Bana doğrudan e-posta ile ulaşmak ister misin?</p>
+            <a href="mailto:sadiyenursaglam@gmail.com" class="btn btn-secondary btn-sm">
+              ✉️ <span data-i18n="sendEmailBtn">E-posta Gönder</span>
+            </a>
+          </div>
+        </aside>
+
+        <!-- Sağ Taraf: Mesaj Akışı -->
+        <div class="chat-main glass-card">
+          <div class="chat-main-header">
+            <div>
+              <h3 id="activeChannelTitle"># genel-sohbet</h3>
+              <p id="activeChannelDesc" data-i18n="chGeneralDesc">Ziyaretçilerin tanışıp sohbet edebileceği ortak alan.</p>
+            </div>
+            <div class="online-pill">
+              <span class="pulse-dot"></span>
+              <span data-i18n="chatActiveBadge">Oda Aktif</span>
+            </div>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <!-- JS ile doldurulacak -->
+          </div>
+
+          <form class="chat-input-form" id="chatForm">
+            <div class="quick-emojis">
+              <button type="button" class="emoji-chip" data-emoji="👋">👋</button>
+              <button type="button" class="emoji-chip" data-emoji="💻">💻</button>
+              <button type="button" class="emoji-chip" data-emoji="🚀">🚀</button>
+              <button type="button" class="emoji-chip" data-emoji="🎯">🎯</button>
+              <button type="button" class="emoji-chip" data-emoji="👏">👏</button>
+            </div>
+            <div class="chat-compose-row">
+              <input type="text" id="chatInput" maxlength="280" placeholder="Mesajını yaz..." autocomplete="off" required />
+              <button type="submit" class="btn btn-primary" data-i18n="sendBtn">Gönder</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. İLETİŞİM (CONTACT) -->
+    <section id="section-contact" class="page-section" aria-labelledby="contactTitle">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contactTag">BAĞLANTI KUR</span>
+        <h2 id="contactTitle" class="section-title" data-i18n="contactTitle">Benimle İletişime Geç</h2>
+        <p class="section-subtitle" data-i18n="contactSubtitle">
+          Projeler, öğrenme tavsiyeleri, staj/eğitim paylaşımları veya tanışmak için bana yazabilirsin.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <a href="mailto:sadiyenursaglam@gmail.com" class="glass-card contact-card">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <small data-i18n="emailLabel">E-posta</small>
+              <strong>sadiyenursaglam@gmail.com</strong>
+            </div>
+            <span class="arrow-icon">↗</span>
+          </a>
+
+          <a href="https://linkedin.com/in/sadiye-nur-sa%C4%9Flam" target="_blank" rel="noopener noreferrer" class="glass-card contact-card">
+            <span class="contact-icon">💼</span>
+            <div>
+              <small>LinkedIn</small>
+              <strong>linkedin.com/in/sadiye-nur-sağlam</strong>
+            </div>
+            <span class="arrow-icon">↗</span>
+          </a>
+
+          <div class="glass-card contact-card static-card">
+            <span class="contact-icon">🎓</span>
+            <div>
+              <small data-i18n="locationLabel">Konum & Okul</small>
+              <strong data-i18n="locationValue">Zonguldak Devrek Bülent Ecevit Üni. • Gaziantep</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form" id="contactForm">
+          <h3 data-i18n="contactFormTitle">Bana Hızlı Mesaj Gönder</h3>
+          <div class="form-group">
+            <label for="cName" data-i18n="formName">Adın Soyadın</label>
+            <input type="text" id="cName" required placeholder="Adınız..." />
+          </div>
+          <div class="form-group">
+            <label for="cSubject" data-i18n="formSubject">Konu</label>
+            <input type="text" id="cSubject" required placeholder="Merhaba..." />
+          </div>
+          <div class="form-group">
+            <label for="cMessage" data-i18n="formMessage">Mesajın</label>
+            <textarea id="cMessage" rows="4" required placeholder="Mesajınızı buraya yazabilirsiniz..."></textarea>
+          </div>
+          <div class="contact-form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="formSubmitMail">E-posta Uygulamasıyla Gönder</button>
+            <button type="button" class="btn btn-secondary" id="saveToChatNoteBtn" data-i18n="formSubmitRoom">Sohbet Odasına Not Bırak</button>
+          </div>
+          <p class="form-feedback" id="contactFeedback"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Sadiye Nur Sağlam — <span data-i18n="footerQuote">Merak ve cesaretle üretildi.</span></p>
+      <div class="footer-links">
+        <a href="mailto:sadiyenursaglam@gmail.com">E-posta</a>
+        <a href="https://linkedin.com/in/sadiye-nur-sa%C4%9Flam" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ziyaretçi Yardımcı Asistanı (Floating Assistant Widget) -->
+  <div class="assistant-wrapper" id="assistantWrapper">
+    <button class="assistant-fab" id="assistantToggleBtn" aria-label="Site Asistanını Aç">
+      <span class="fab-icon">🤖</span>
+      <span class="fab-label" data-i18n="assistantBtn">Asistan</span>
+    </button>
+
+    <div class="assistant-panel glass-card hidden" id="assistantPanel" role="dialog" aria-label="Sadiye'nin Site Asistanı">
+      <div class="assistant-header">
+        <div class="assistant-title-wrap">
+          <span class="assistant-avatar">✨</span>
+          <div>
+            <strong data-i18n="assistantName">NurBot • Site Asistanı</strong>
+            <small data-i18n="assistantStatus">Sana yardımcı olmak için buradayım</small>
+          </div>
+        </div>
+        <button class="assistant-close" id="assistantCloseBtn" aria-label="Kapat">✕</button>
+      </div>
+
+      <div class="assistant-messages" id="assistantMessages"></div>
+
+      <div class="assistant-quick-chips" id="assistantQuickChips"></div>
+
+      <form class="assistant-form" id="assistantForm">
+        <input type="text" id="assistantInput" placeholder="Bir soru sor..." autocomplete="off" required />
+        <button type="submit" class="btn btn-primary btn-sm">➤</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
