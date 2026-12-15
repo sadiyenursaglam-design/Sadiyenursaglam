@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadiye Nur Sağlam | Kişisel Portfolyo</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-tab="home">
+  <div class="top-ambient-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand-link" onclick="switchTab('home'); return false;">
+        <span class="brand-badge">SN</span>
+        <span data-bind="name">Sadiye Nur Sağlam</span>
+      </a>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü Aç">☰</button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Ana Menü">
+        <button type="button" class="nav-tab active" data-tab="home">Ana Sayfa</button>
+        <button type="button" class="nav-tab" data-tab="about">Hakkımda</button>
+        <button type="button" class="nav-tab" data-tab="education">Eğitim ve Beceriler</button>
+        <button type="button" class="nav-tab" data-tab="games">Oyunlar ve Yarışma</button>
+        <button type="button" class="nav-tab" data-tab="community">Topluluk ve İletişim</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ANA SAYFA -->
+    <section id="panel-home" class="tab-panel active">
+      <div class="hero-grid">
+        <div>
+          <div class="section-kicker">Bilişim Sistemleri ve Teknolojileri • 1. Sınıf</div>
+          <h1 class="hero-title">
+            Merhaba, ben <span class="gradient-text" data-bind="name">Sadiye Nur Sağlam</span>
+          </h1>
+          <p class="hero-subtitle" data-bind="goal">
+            Eğitimime sıfırdan başlayarak kendimi daha iyi yerlere taşımayı hedefleyen bir üniversite öğrencisi.
+          </p>
+
+          <div class="motto-box">
+            <span data-bind="motto">"Merakla başlayan her yolculuk yeni bir şey üretme cesaretiyle anlam kazanır."</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" onclick="switchTab('about')">Hakkımda</button>
+            <button type="button" class="btn btn-secondary" onclick="switchTab('games')">Oyunlar ve Yarışma</button>
+            <button type="button" class="btn btn-secondary" onclick="switchTab('community')">İletişim ve Sohbet</button>
+          </div>
+        </div>
+
+        <div class="card profile-card">
+          <div class="profile-avatar-wrap">
+            <img class="profile-avatar" data-bind="photo" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Sadiye Nur Sağlam profil fotoğrafı" />
+          </div>
+          <h2 style="font-size: 1.2rem; font-weight: 700;" data-bind="name">Sadiye Nur Sağlam</h2>
+          <p class="section-desc mt-1" style="font-size: 0.86rem;" data-bind="department">Bilişim Sistemleri ve Teknolojileri (1. Sınıf)</p>
+          <div class="info-pills">
+            <span class="pill" data-bind="city">Gaziantep</span>
+            <span class="pill" data-bind="university">Zonguldak Devrek Bülent Ecevit Üniversitesi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3 mt-4">
+        <div class="card">
+          <div class="section-kicker">Eğitim Odaklı</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.35rem;">Algoritma, Python ve Web</h3>
+          <p class="section-desc" style="font-size: 0.88rem;">
+            Algoritma, Python, Web Tasarım ve Yazılım Geliştirme alanlarında öğrenme yolculuğumu adım adım ilerletiyorum.
+          </p>
+        </div>
+        <div class="card">
+          <div class="section-kicker">Etkileşimli Yarışma</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.35rem;">Bilişim Tabu ve Quiz</h3>
+          <p class="section-desc" style="font-size: 0.88rem;">
+            Derslerle bağlantılı Bilişim Tabu, Kod Bilgi Yarışması ve Algoritma Sıralama oyunlarıyla puan toplayabilirsin.
+          </p>
+        </div>
+        <div class="card">
+          <div class="section-kicker">Topluluk ve Asistan</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.35rem;">Sohbet, Mesaj ve Asistan</h3>
+          <p class="section-desc" style="font-size: 0.88rem;">
+            Üye/takma ad ile sohbete katılabilir, kısa mesaj bırakabilir veya sağ alttaki Kişisel Asistan ile konuşabilirsin.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HAKKIMDA -->
+    <section id="panel-about" class="tab-panel">
+      <div class="section-header">
+        <div class="section-kicker">Kimlik, Motto ve Hobiler</div>
+        <h2 class="section-title">Hakkımda</h2>
+        <p class="section-desc">Kişisel bilgilerim, bakış açım, hobilerim ve profil ayarlarım.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.85rem;">Kişisel Profil</h3>
+          <div class="timeline-item">
+            <div class="timeline-meta">Ad Soyad & Memleket</div>
+            <div><strong data-bind="name">Sadiye Nur Sağlam</strong> — <span data-bind="city">Gaziantep</span></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">Lise Mezunu</div>
+            <div data-bind="highSchool">Yeşilevler Borsa İstanbul Anadolu Lisesi</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">Üniversite</div>
+            <div><strong data-bind="university">Zonguldak Devrek Bülent Ecevit Üniversitesi</strong> — <span data-bind="department">Bilişim Sistemleri ve Teknolojileri (1. Sınıf)</span></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">Hedef</div>
+            <div data-bind="goal">Eğitimime sıfırdan başlayarak kendimi daha iyi yerlere taşımayı hedefleyen bir üniversite öğrencisi.</div>
+          </div>
+          <div class="mt-3">
+            <h4 style="font-size: 0.95rem; margin-bottom: 0.5rem;">Hobilerim</h4>
+            <div id="hobbiesList" class="info-pills" style="justify-content: flex-start;"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.85rem;">Bilgileri ve Fotoğrafı Güncelle</h3>
+          <form id="profileForm">
+            <div class="form-group">
+              <label class="form-label" for="photoUpload">Profil Fotoğrafı Yükle</label>
+              <input type="file" id="photoUpload" accept="image/*" class="input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="editName">Ad Soyad</label>
+              <input type="text" id="editName" class="input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="editGoal">Hedef / Kısa Tanıtım</label>
+              <input type="text" id="editGoal" class="input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="editMotto">Motto</label>
+              <input type="text" id="editMotto" class="input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="editHobbies">Hobiler (virgülle ayır)</label>
+              <input type="text" id="editHobbies" class="input" />
+            </div>
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">Kaydet</button>
+              <button type="button" class="btn btn-secondary" onclick="resetProfileDefaults()">Varsayılana Dön</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- EĞİTİM VE BECERİLER -->
+    <section id="panel-education" class="tab-panel">
+      <div class="section-header">
+        <div class="section-kicker">Akademik Yolculuk ve Yazılım</div>
+        <h2 class="section-title">Eğitim ve Beceriler</h2>
+        <p class="section-desc">Aldığım eğitimler, okul geçmişim ve şu anki başlangıç/gelişim seviyelerim.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.85rem;">Eğitim Geçmişi ve Aldığım Eğitimler</h3>
+          <div class="timeline-item">
+            <div class="timeline-meta">Üniversite • 1. Sınıf</div>
+            <div><strong>Zonguldak Devrek Bülent Ecevit Üniversitesi</strong></div>
+            <div class="section-desc" style="font-size: 0.86rem;">Bilişim Sistemleri ve Teknolojileri</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">Lise Eğitimi</div>
+            <div><strong>Yeşilevler Borsa İstanbul Anadolu Lisesi</strong></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">Güncel Eğitim Alanları</div>
+            <div id="coursesList" class="info-pills" style="justify-content: flex-start; margin-top: 0.4rem;"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.85rem;">Beceriler</h3>
+          <div id="skillsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OYUNLAR VE YARIŞMA -->
+    <section id="panel-games" class="tab-panel">
+      <div class="section-header">
+        <div class="section-kicker">Ders Odaklı Etkileşimli Yarışmalar</div>
+        <h2 class="section-title">Oyunlar ve Yarışma</h2>
+        <p class="section-desc">Bilişim Tabu, Kod Bilgi Yarışması ve Algoritma Sıralama ile puan topla ve liderlik tablosuna ekle.</p>
+      </div>
+
+      <div class="game-selector">
+        <button type="button" class="btn btn-primary" data-game-btn="tabu" onclick="selectGame('tabu')">Bilişim Tabu</button>
+        <button type="button" class="btn btn-secondary" data-game-btn="quiz" onclick="selectGame('quiz')">Kod Bilgi Yarışması</button>
+        <button type="button" class="btn btn-secondary" data-game-btn="algo" onclick="selectGame('algo')">Algoritma Sıralama</button>
+      </div>
+
+      <div class="game-stats-bar">
+        <div style="display:flex; gap:1.25rem; flex-wrap:wrap;">
+          <div class="stat-chip">Puan: <strong id="gameScore" class="mono">0</strong></div>
+          <div class="stat-chip">Süre: <strong id="gameTimer" class="mono">60 sn</strong></div>
+        </div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+          <input type="text" id="playerNickInput" class="input" placeholder="Oyuncu adı (örn. Sadiye)" style="width: 190px; padding: 0.45rem 0.7rem;" />
+          <button type="button" class="btn btn-primary btn-sm" onclick="saveScoreToLeaderboard()">Skoru Kaydet</button>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items: start;">
+        <div id="gameStage"></div>
+
+        <div class="card">
+          <h3 style="font-size: 1.08rem; margin-bottom: 0.75rem;">Liderlik Tablosu</h3>
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Oyuncu</th>
+                <th>Oyun</th>
+                <th>Puan</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPLULUK VE İLETİŞİM -->
+    <section id="panel-community" class="tab-panel">
+      <div class="section-header">
+        <div class="section-kicker">Sohbet, Mesaj ve Bağlantılar</div>
+        <h2 class="section-title">Topluluk ve İletişim</h2>
+        <p class="section-desc">Bana kısa mesaj bırakabilir, üye/takma ad ile sohbete katılabilir veya iletişim kanallarımdan ulaşabilirsin.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.85rem;">İletişim Bilgileri</h3>
+          <div class="timeline-item">
+            <div class="timeline-meta">E-posta</div>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem;">
+              <a data-bind="email" href="mailto:sadiyenursaglam@gmail.com" style="color: var(--accent); text-decoration:none; font-weight:600;">sadiyenursaglam@gmail.com</a>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="copyEmailAddress()">Kopyala</button>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">LinkedIn</div>
+            <a data-bind="linkedin" href="https://www.linkedin.com/in/sadiye-nur-sa%C4%9Flam-5009ab42b" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm mt-1">
+              LinkedIn Profilini Aç ↗
+            </a>
+          </div>
+
+          <h3 style="font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.65rem;">Kısa Mesaj Bırak</h3>
+          <form id="shortMessageForm">
+            <div class="form-group">
+              <input type="text" id="msgSender" class="input" placeholder="Adın veya takma adın" />
+            </div>
+            <div class="form-group">
+              <textarea id="msgBody" class="textarea" placeholder="Kısa mesajını buraya yaz..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kısa Mesaj Gönder</button>
+          </form>
+
+          <div id="shortMessagesList" class="mt-3" style="display:flex; flex-direction:column; gap:0.5rem;"></div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">Üye Girişi ve Sohbet Odası</h3>
+          <p id="memberStatusText" class="section-desc" style="font-size: 0.84rem; margin-bottom: 0.85rem;"></p>
+
+          <div id="memberLoginBox" style="display:flex; gap:0.5rem; margin-bottom: 0.9rem;">
+            <input type="text" id="memberNickInput" class="input" placeholder="Üye veya takma ad gir..." />
+            <button type="button" class="btn btn-primary btn-sm" onclick="setMemberLogin()">Giriş Yap</button>
+          </div>
+
+          <div id="memberActiveBox" style="display:none; justify-content:flex-end; margin-bottom: 0.65rem;">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="logoutMember()">Çıkış Yap</button>
+          </div>
+
+          <div id="communityChatBox" class="chat-box"></div>
+
+          <form onsubmit="sendCommunityChat(event)" style="display:flex; gap:0.5rem;">
+            <input type="text" id="communityChatInput" class="input" placeholder="Sohbete mesaj yaz..." />
+            <button type="submit" class="btn btn-primary btn-sm">Gönder</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SAĞ ALT KİŞİSEL ASİSTAN PANELİ -->
+  <div id="assistantDrawer" class="assistant-drawer" role="dialog" aria-label="Kişisel Asistan">
+    <div class="assistant-header">
+      <div>
+        <div style="font-weight: 700; font-size: 0.95rem;">Kişisel Asistan</div>
+        <div style="font-size: 0.74rem; color: var(--text-muted);">Sadiye Nur Sağlam • Soru & Güncelleme</div>
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm" onclick="toggleAssistant()">✕</button>
+    </div>
+    <div id="assistantMessages" class="assistant-messages"></div>
+    <form id="assistantForm" class="assistant-footer">
+      <input type="text" id="assistantInput" class="input" placeholder="Soru sor veya 'motto: ...' yaz..." style="padding: 0.52rem 0.75rem;" />
+      <button type="submit" class="btn btn-primary btn-sm">Sor</button>
+    </form>
+  </div>
+
+  <button type="button" class="assistant-fab" onclick="toggleAssistant()">
+    <span>✦</span>
+    <span>Kişisel Asistan</span>
+  </button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
