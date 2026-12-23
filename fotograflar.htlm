@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotoğraflarım | Sadiye Nur Sağlam</title>
+<style>
+* { box-sizing: border-box; }
+body {
+ margin: 0;
+ background: #101116;
+ color: white;
+ font-family: Arial, sans-serif;
+}
+header {
+ padding: 22px 8%;
+ border-bottom: 1px solid #333;
+ display: flex;
+ justify-content: space-between;
+}
+.logo { color: #ffc44e; font-weight: bold; }
+a { color: #ffc44e; text-decoration: none; }
+main { max-width: 1100px; margin: 60px auto; padding: 20px; }
+h1 { text-align: center; color: #ffc44e; }
+.description { text-align: center; color: #aaa; margin-bottom: 40px; }
+.gallery {
+ display: grid;
+ grid-template-columns: repeat(3,1fr);
+ gap: 20px;
+}
+.photo {
+ background: #1b1d25;
+ border: 1px solid #34343c;
+ border-radius: 15px;
+ overflow: hidden;
+}
+.photo img {
+ width: 100%;
+ height: 230px;
+ object-fit: cover;
+ display: block;
+}
+.photo p { text-align: center; color: #ffc44e; }
+@media(max-width:650px) {
+ .gallery { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">SN | Sadiye Nur Sağlam</div>
+ <a href="index.html">← Ana Sayfa</a>
+</header>
+<main>
+ <h1>Fotoğraf Galerim</h1>
+ <p class="description">Anılarım, gezilerim ve güzel karelerim...</p>
+ <div class="gallery">
+  <div class="photo"><img src="fotograflar/foto1.jpg" alt="Fotoğraf 1"><p>Güzel Anılar</p></div>
+  <div class="photo"><img src="fotograflar/foto2.jpg" alt="Fotoğraf 2"><p>Gezilerim</p></div>
+  <div class="photo"><img src="fotograflar/foto3.jpg" alt="Fotoğraf 3"><p>Özel Anlar</p></div>
+  <div class="photo"><img src="fotograflar/foto4.jpg" alt="Fotoğraf 4"><p>Hatıralarım</p></div>
+  <div class="photo"><img src="fotograflar/foto5.jpg" alt="Fotoğraf 5"><p>Keşiflerim</p></div>
+  <div class="photo"><img src="fotograflar/foto6.jpg" alt="Fotoğraf 6"><p>Benim Dünyam</p></div>
+ </div>
+</main>
+</body>
+</html>
+HTML
